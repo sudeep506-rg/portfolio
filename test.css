@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(6, 19, 39);
+    display: flex;
+    justify-content:center;
+    align-items:center;
+
+}
+.outer{
+       background-color:rgb(85, 41, 126) ;
+       height: 500px;
+       width: 500px;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       border-radius: 100px;
+       text-align: center;
+       flex-direction: column;
+      
+}
+.inner{
+    background-color: rgb(70, 32, 105);
+     height: 150px;
+     width: 150px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     
+      
+      
+}
+.img1{
+         height: 100px;
+         width:100px;
+         border-radius: 50%;
+         object-fit: cover;
+}
+button{
+    height: 50px;
+    width: 70px;
+    background-color: rgb(70, 32, 105);
+    color: azure;
+    border-radius: 10px;
+    border: none;
+}
+button:hover{
+    background-color: cornflowerblue;
+}
